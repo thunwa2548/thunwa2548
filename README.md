@@ -1,12 +1,12 @@
 <!-- Animated Wave Header -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7aa2f7,50:bb9af7,100:24283b&height=200§ion=header&text=Thunwa%20W.&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Student%20%7C%20Web%20Developer%20%7C%20Python%20Enthusiast&descAlignY=58&descSize=18" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7aa2f7,50:bb9af7,100:24283b&height=200§ion=header&text=Thunwa%20W.&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Student%20%7C%20Web%20Developer&descAlignY=58&descSize=18" width="100%" />
 </p>
 
 <!-- Typing Animation -->
 <p align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=7AA2F7¢er=true&vCenter=true&width=600&lines=Hi+there%2C+welcome+to+my+profile!+%F0%9F%91%8B;Exploring+Web+Dev%2C+Python+%26+C%23+%F0%9F%9A%80;Always+learning+something+new+%E2%9C%A8" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&pause=1000&color=7AA2F7¢er=true&vCenter=true&width=600&lines=Hi+there%2C+welcome+to+my+profile!+%F0%9F%91%8B;Exploring+Web+Dev%2C+Python+%26+C%23+%F0%9F%9A%80;Always+learning+something+new+%E2%9C%A8" alt="Typing SVG" />
   </a>
 </p>
 
