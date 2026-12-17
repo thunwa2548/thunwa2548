@@ -1,6 +1,6 @@
 <!-- Animated Wave Header -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7aa2f7,50:bb9af7,100:24283b&height=180§ion=header&text=Thunwa%20W.&fontSize=50&fontColor=ffffff&fontAlignY=38&desc=IT%20Developer%20and%20Support%20%7C%20KU%20Sriracha&descAlignY=58&descSize=18" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7aa2f7,50:bb9af7,100:24283b&height=180§ion=header&text=Thunwa%20W.&fontSize=50&fontColor=ffffff&fontAlignY=38&desc=Kasetsart%20University%20Sriracha%20Campus&descAlignY=58&descSize=18" width="100%" />
 </p>
 <!-- Social & Stats Badges -->
 <p align="center">
