@@ -1,6 +1,6 @@
 <!-- Animated Wave Header -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7aa2f7,50:bb9af7,100:24283b&height=200§ion=header&text=Thunwa%20Wattanapiromsakul&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=IT%20Developer%20%26%20Support%20%7C%20KU%20Sriracha&descAlignY=58&descSize=18" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7aa2f7,50:bb9af7,100:24283b&height=180§ion=header&text=Thunwa%20W.&fontSize=50&fontColor=ffffff&fontAlignY=38&desc=IT%20Developer%20%26%20Support%20%7C%20KU%20Sriracha&descAlignY=58&descSize=18" width="100%" />
 </p>
 
 <!-- Social & Stats Badges -->
@@ -39,15 +39,17 @@ I have a solid foundation and hands-on experience in web and mobile application 
 <p align="left">
   <img src="https://skillicons.dev/icons?i=html,css,react,nodejs&theme=dark" alt="Web & Mobile" />
 </p>
+
 *(Including **React Native** for cross-platform mobile development)*
 
 #### 🗄️ Database & Tools
 <p align="left">
   <img src="https://skillicons.dev/icons?i=mysql,supabase,git,github,vscode&theme=dark" alt="Database & Tools" />
 </p>
-* **Database:** MySQL, SQL Server, Supabase
-* **AI & Machine Learning:** YOLOv8, Gemini API, ML Fundamentals (Neural Networks, K-Means), DSS
-* **Tools:** Git, GitHub, Google Colab, Excel, Canva
+
+- **Database:** MySQL, SQL Server, Supabase
+- **AI & Machine Learning:** YOLOv8, Gemini API, ML Fundamentals (Neural Networks, K-Means), DSS
+- **Tools:** Git, GitHub, Google Colab, Excel, Canva
 
 ---
 
