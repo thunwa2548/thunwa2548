@@ -1,45 +1,85 @@
-<!-- Header Banner -->
-#Hello-World
-<h1 align="center">สวัสดีครับ ยินดีต้อนรับสู่โปรไฟล์ของ Thunwa 👋</h1>
-<h3 align="center">A passionate student & developer exploring Web Development, Python, and C#</h3>
+<!-- Animated Wave Header -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7aa2f7,50:bb9af7,100:24283b&height=200§ion=header&text=Thunwa%20W.&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Student%20%7C%20Web%20Developer%20%7C%20Python%20Enthusiast&descAlignY=58&descSize=18" width="100%" />
+</p>
 
----
+<!-- Typing Animation -->
+<p align="center">
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=7AA2F7¢er=true&vCenter=true&width=600&lines=Hi+there%2C+welcome+to+my+profile!+%F0%9F%91%8B;Exploring+Web+Dev%2C+Python+%26+C%23+%F0%9F%9A%80;Always+learning+something+new+%E2%9C%A8" alt="Typing SVG" />
+  </a>
+</p>
 
-### 👨‍💻 เกี่ยวกับฉัน (About Me)
-- 🔭 ปัจจุบันกำลังพัฒนาโปรเจกต์ด้าน **Web Application** และ **Python**
-- 🌱 กำลังเรียนรู้และต่อยอดทักษะด้าน **TypeScript**, **C#** และ **JavaScript**
-- 💬 สอบถามหรือพูดคุยเกี่ยวกับการเขียนโค้ดและโปรเจกต์ต่างๆ ได้เลยครับ
-- 📫 ช่องทางการติดต่อ: `[thunwa.w@ku.th]`
-
----
-
-### 🛠️ ภาษาและเครื่องมือที่ใช้ (Tech Stack)
-<p align="left">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=c-sharp&logoColor=white" alt="C#" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
-  <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white" alt="VS Code" />
+<!-- Social & Stats Badges -->
+<p align="center">
+  <a href="mailto:thunwa.w@ku.th">
+    <img src="https://img.shields.io/badge/Email-thunwa.w%40ku.th-7aa2f7?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+  <img src="https://komarev.com/ghpvc/?username=thunwa2548&label=Profile%20Views&color=bb9af7&style=for-the-badge" alt="Profile Views" />
 </p>
 
 ---
 
-### 🚀 โปรเจกต์ที่แนะนำ (Featured Projects)
-- **[Thunwa-pythoncode](https://github.com/thunwa2548/Thunwa-pythoncode)** – คลังโค้ดและการฝึกฝนภาษา Python
-- **[MyProfileAppThunwa](https://github.com/thunwa2548/MyProfileAppThunwa)** – แอปพลิเคชันแนะนำตัวที่พัฒนาด้วย TypeScript
-- **[wordshop_web_app](https://github.com/thunwa2548/wordshop_web_app)** – เว็บแอปพลิเคชันที่พัฒนาด้วย C#
-- **[projectml](https://github.com/thunwa2548/projectml)** – โปรเจกต์หน้าเว็บและ HTML
+### 👨‍💻 About Me
+> *"Code is like humor. When you have to explain it, it’s bad."*
+
+- 🔭 **Currently working on:** Web Applications & Python projects
+- 🌱 **Currently learning:** TypeScript, C#, and modern JavaScript frameworks
+- 💬 **Ask me about:** Web development, programming fundamentals, or any of my repos
+- 📫 **Reach me at:** [thunwa.w@ku.th](mailto:thunwa.w@ku.th)
 
 ---
 
-### 📊 สถิติ GitHub ของฉัน (GitHub Stats)
+### 🛠️ Tech Stack & Tools
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=thunwa2548&show_icons=true&theme=tokyonight&hide_border=true" alt="Thunwa's GitHub stats" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=thunwa2548&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" height="165" />
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=python,ts,cs,js,html,css,git,github,vscode&theme=dark" alt="Tech Stack Icons" />
+  </a>
+</p>
+
+---
+
+### 🚀 Featured Projects
+<table align="center" width="100%">
+  <tr>
+    <td width="50%" align="center">
+      <a href="https://github.com/thunwa2548/Thunwa-pythoncode">
+        <img src="https://github-readme-stats.vercel.app/api/pin/?username=thunwa2548&repo=Thunwa-pythoncode&theme=tokyonight&hide_border=true" width="100%" alt="Thunwa-pythoncode" />
+      </a>
+    </td>
+    <td width="50%" align="center">
+      <a href="https://github.com/thunwa2548/MyProfileAppThunwa">
+        <img src="https://github-readme-stats.vercel.app/api/pin/?username=thunwa2548&repo=MyProfileAppThunwa&theme=tokyonight&hide_border=true" width="100%" alt="MyProfileAppThunwa" />
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center">
+      <a href="https://github.com/thunwa2548/wordshop_web_app">
+        <img src="https://github-readme-stats.vercel.app/api/pin/?username=thunwa2548&repo=wordshop_web_app&theme=tokyonight&hide_border=true" width="100%" alt="wordshop_web_app" />
+      </a>
+    </td>
+    <td width="50%" align="center">
+      <a href="https://github.com/thunwa2548/projectml">
+        <img src="https://github-readme-stats.vercel.app/api/pin/?username=thunwa2548&repo=projectml&theme=tokyonight&hide_border=true" width="100%" alt="projectml" />
+      </a>
+    </td>
+  </tr>
+</table>
+
+---
+
+### 📊 GitHub Analytics
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=thunwa2548&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" height="165" alt="GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=thunwa2548&layout=compact&theme=tokyonight&hide_border=true" height="165" alt="Top Languages" />
 </p>
 
 <p align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=thunwa2548&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+</p>
+
+<!-- Animated Wave Footer -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:24283b,50:bb9af7,100:7aa2f7&height=100§ion=footer" width="100%" />
 </p>
